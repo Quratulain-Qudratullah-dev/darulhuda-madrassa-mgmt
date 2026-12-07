@@ -1,0 +1,26 @@
+{
+  "name": "Dar-ul-Huda | Quran & Madrassa Management System",
+  "short_name": "HifzTracker",
+  "description": "Comprehensive Quran & Madrassa Management System with Daily Sabq, Sabqi, Manzil Hifz Tracker, Parent Portal, and Interactive Quran Reader.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#064e3b",
+  "theme_color": "#064e3b",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

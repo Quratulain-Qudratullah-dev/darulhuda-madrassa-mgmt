@@ -1,0 +1,181 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-size: 14.5px;
+  }
+
+  html[lang='ur'] {
+    font-size: 13.5px;
+  }
+
+  html[lang='ar'] {
+    font-size: 14.5px;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'SF Pro Display', system-ui, sans-serif;
+    background: radial-gradient(circle at 10% 10%, rgba(16, 185, 129, 0.12), transparent 40%),
+      radial-gradient(circle at 90% 15%, rgba(245, 158, 11, 0.12), transparent 35%),
+      radial-gradient(circle at 50% 90%, rgba(6, 78, 59, 0.08), transparent 45%),
+      #f4f7f6;
+    background-attachment: fixed;
+    color: #0f172a;
+  }
+
+  html[lang='ur'] body {
+    font-family: 'Noto Nastaliq Urdu', -apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', serif;
+    line-height: 2.35 !important;
+    word-spacing: 2px;
+    letter-spacing: 0;
+  }
+
+  /* Prevent Tailwind text-* utility classes from crushing Urdu Nastaliq vertical line height */
+  html[lang='ur'] h1,
+  html[lang='ur'] h2,
+  html[lang='ur'] h3,
+  html[lang='ur'] h4,
+  html[lang='ur'] p,
+  html[lang='ur'] span,
+  html[lang='ur'] div,
+  html[lang='ur'] label,
+  html[lang='ur'] button,
+  html[lang='ur'] a,
+  html[lang='ur'] li,
+  html[lang='ur'] td,
+  html[lang='ur'] th {
+    line-height: 2.35 !important;
+  }
+
+  html[lang='ur'] h1,
+  html[lang='ur'] h2,
+  html[lang='ur'] h3,
+  html[lang='ur'] h4 {
+    padding-top: 0.15em;
+    padding-bottom: 0.15em;
+  }
+
+  html[lang='ar'] body {
+    font-family: 'Amiri', 'Scheherazade New', -apple-system, serif;
+    line-height: 1.95;
+  }
+}
+
+.font-arabic {
+  font-family: 'Amiri', 'Scheherazade New', serif;
+  line-height: 2.2 !important;
+}
+
+.font-urdu {
+  font-family: 'Noto Nastaliq Urdu', 'Amiri', serif;
+  line-height: 2.38 !important;
+  word-spacing: 2px;
+}
+
+/* Apple VisionOS / iOS 18 Glossy Glassmorphism */
+.apple-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.92) 0%,
+    rgba(255, 255, 255, 0.78) 100%
+  );
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow:
+    0 20px 45px -15px rgba(6, 78, 59, 0.09),
+    0 4px 16px -2px rgba(15, 23, 42, 0.04),
+    inset 0 1px 1px rgba(255, 255, 255, 0.95);
+}
+
+.apple-glass-Interactive {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.95) 0%,
+    rgba(248, 250, 252, 0.82) 100%
+  );
+  backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(16, 185, 129, 0.18);
+  box-shadow:
+    0 14px 34px -10px rgba(6, 78, 59, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 1);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.apple-glass-Interactive:hover {
+  transform: translateY(-3px);
+  border-color: rgba(16, 185, 129, 0.45);
+  box-shadow:
+    0 22px 44px -12px rgba(6, 78, 59, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 1);
+}
+
+.islamic-pattern,
+.apple-emerald-gloss {
+  background: linear-gradient(135deg, #065f46 0%, #064e3b 55%, #022c22 100%);
+  position: relative;
+  border: 1px solid rgba(251, 191, 36, 0.28);
+  box-shadow:
+    0 24px 48px -12px rgba(6, 78, 59, 0.35),
+    inset 0 1px 2px rgba(255, 255, 255, 0.28);
+}
+
+.apple-btn-emerald {
+  background: linear-gradient(180deg, #10b981 0%, #059669 45%, #047857 100%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow:
+    0 10px 22px -6px rgba(5, 150, 105, 0.45),
+    inset 0 1px 1px rgba(255, 255, 255, 0.45);
+  transition: all 0.2s ease;
+}
+
+.apple-btn-emerald:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.apple-btn-gold {
+  background: linear-gradient(180deg, #fcd34d 0%, #f59e0b 55%, #d97706 100%);
+  color: #022c22;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow:
+    0 10px 22px -6px rgba(245, 158, 11, 0.45),
+    inset 0 1px 1px rgba(255, 255, 255, 0.7);
+  transition: all 0.2s ease;
+}
+
+.apple-btn-gold:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.animate-float-3d {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
+
+/* Hide any external injected preview watermark or badge outside #root */
+body > a[href*="netlify"],
+body > iframe[src*="netlify"],
+body > div:not(#root)[style*="fixed"],
+[id*="netlify-badge"],
+[class*="netlify-badge"],
+[data-netlify-deploy-badge] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}

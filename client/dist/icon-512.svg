@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="emeraldGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="45%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#022c22" />
+    </linearGradient>
+    <linearGradient id="topGloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.0" />
+    </linearGradient>
+    <linearGradient id="gold3d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="45%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+    <linearGradient id="page3d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#fef3c7" />
+    </linearGradient>
+    <filter id="drop3d" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#022c22" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <!-- Apple iOS Squircle Base -->
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#emeraldGlass)" />
+  <rect x="10" y="10" width="236" height="118" rx="54" fill="url(#topGloss)" />
+  <rect x="14" y="14" width="228" height="228" rx="52" fill="none" stroke="url(#gold3d)" stroke-width="3.5" stroke-opacity="0.65" />
+
+  <!-- Glowing Aura -->
+  <circle cx="128" cy="122" r="68" fill="#fbbf24" fill-opacity="0.16" />
+
+  <!-- 3D Golden Crescent & Star -->
+  <path d="M128 38 C116 38 106 47 106 59 C106 71 116 80 128 80 C122 80 116 73 116 59 C116 45 122 38 128 38 Z" fill="url(#gold3d)" filter="url(#drop3d)" />
+  <polygon points="138,52 141,57 147,57 142,61 144,67 138,63 132,67 134,61 129,57 135,57" fill="url(#gold3d)" />
+
+  <!-- 3D Open Holy Quran Pages -->
+  <g filter="url(#drop3d)">
+    <!-- Left Page -->
+    <path d="M56 96 Q92 86 126 106 L126 168 Q92 148 56 158 Z" fill="url(#page3d)" stroke="url(#gold3d)" stroke-width="3" />
+    <!-- Right Page -->
+    <path d="M200 96 Q164 86 130 106 L130 168 Q164 148 200 158 Z" fill="url(#page3d)" stroke="url(#gold3d)" stroke-width="3" />
+    <!-- Quran Text Lines -->
+    <path d="M70 112 Q96 106 116 118 M70 126 Q96 120 116 132 M70 140 Q96 134 116 146" stroke="#065f46" stroke-width="3.5" stroke-linecap="round" fill="none" opacity="0.65" />
+    <path d="M186 112 Q160 106 140 118 M186 126 Q160 120 140 132 M186 140 Q160 134 140 146" stroke="#065f46" stroke-width="3.5" stroke-linecap="round" fill="none" opacity="0.65" />
+  </g>
+
+  <!-- 3D Golden Wooden Rehal (Stand) -->
+  <g filter="url(#drop3d)">
+    <path d="M52 162 L204 162 L192 174 L64 174 Z" fill="url(#gold3d)" />
+    <path d="M84 172 L164 214 L150 220 L70 176 Z" fill="url(#gold3d)" />
+    <path d="M172 172 L92 214 L106 220 L186 176 Z" fill="url(#gold3d)" />
+  </g>
+</svg>

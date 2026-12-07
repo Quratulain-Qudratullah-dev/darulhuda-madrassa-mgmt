@@ -1,0 +1,12 @@
+node_modules
+client/node_modules
+server/node_modules
+package-lock.json
+client/package-lock.json
+server/package-lock.json
+.env
+server/.env
+.netlify
+server/data/database.json
+Full_Chat_And_Prompts_History.md
+User_Prompts_Only.txt
